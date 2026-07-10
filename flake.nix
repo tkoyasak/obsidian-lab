@@ -149,8 +149,12 @@
               [
                 # bun
                 gitleaks
+                nil
                 # nodejs
+                oxfmt
+                oxlint
                 pkl
+                pkl-lsp
                 typescript-go
               ]
               ++ [
